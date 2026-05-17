@@ -1,0 +1,15 @@
+SMART ONLINE EXAM REGISTRATION SYSTEM
+------------- HALL TICKET -------------
+
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:30.688271300
+
+Status: Approved

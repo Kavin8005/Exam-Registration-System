@@ -1,0 +1,108 @@
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:11.840868100
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:27.895223500
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:29.616619700
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:29.793046500
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:29.957085100
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:30.121466600
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:30.312361300
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:30.469703800
+
+-----------------------------
+Hall Ticket No: HT7237241040996
+Student Name: kavin
+Register No: 723724104099
+Department: B.Tech IT
+Semester: 6
+Exam Type: Semester Exam
+Subject: DBMS
+Fee Status: Paid
+Exam Date: 25-05-2026
+Registered Time: 2026-05-17T15:56:30.688271300
